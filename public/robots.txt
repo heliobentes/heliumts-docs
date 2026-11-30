@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://heliumjs.com/sitemap.xml
+Sitemap: https://heliumts.com/sitemap.xml
